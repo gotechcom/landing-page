@@ -7,9 +7,8 @@
     "directory": ".open-next/assets",
     "binding": "ASSETS"
   },
-  // Uncomment after adding gotechcom.com to Cloudflare DNS zone
-  // "routes": [
-  //   { "pattern": "gotechcom.com/*", "zone_name": "gotechcom.com" },
-  //   { "pattern": "www.gotechcom.com/*", "zone_name": "gotechcom.com" }
-  // ]
+  "routes": [
+    { "pattern": "gotechcom.com/*", "zone_name": "gotechcom.com" },
+    { "pattern": "www.gotechcom.com/*", "zone_name": "gotechcom.com" }
+  ]
 }
