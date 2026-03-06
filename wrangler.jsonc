@@ -1,0 +1,14 @@
+{
+  "name": "gotechcom-landing-page",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2024-12-30",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "routes": [
+    { "pattern": "gotechcom.com/*", "zone_name": "gotechcom.com" },
+    { "pattern": "www.gotechcom.com/*", "zone_name": "gotechcom.com" }
+  ]
+}
