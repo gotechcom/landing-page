@@ -7,6 +7,7 @@ const navLinks = [
   { href: "#about", label: "Về chúng tôi" },
   { href: "#products", label: "Sản phẩm" },
   { href: "#services", label: "Dịch vụ" },
+  { href: "#faq", label: "FAQ" },
   { href: "#contact", label: "Liên hệ" },
 ];
 
@@ -38,7 +39,7 @@ export default function Header() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav aria-label="Main navigation" className="hidden items-center gap-8 md:flex">
           {navLinks.map((link) => (
             <a
               key={link.href}
@@ -64,6 +65,7 @@ export default function Header() {
           <svg
             className="h-6 w-6"
             fill="none"
+            aria-hidden="true"
             stroke="currentColor"
             viewBox="0 0 24 24"
           >
@@ -87,7 +89,7 @@ export default function Header() {
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-border bg-white px-6 py-4 md:hidden">
+        <div aria-label="Mobile navigation" className="border-t border-border bg-white px-6 py-4 md:hidden">
           {navLinks.map((link) => (
             <a
               key={link.href}

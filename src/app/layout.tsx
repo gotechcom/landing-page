@@ -64,12 +64,21 @@ export const metadata: Metadata = {
     title: "GoTechCom — Giải pháp công nghệ toàn diện cho doanh nghiệp",
     description:
       "Chuyên cung cấp phần mềm quản lý bán hàng, trợ lý AI, dịch vụ tư vấn AI và phát triển phần mềm cho doanh nghiệp vừa và nhỏ tại Việt Nam.",
+    images: [
+      {
+        url: "/api/og",
+        width: 1200,
+        height: 630,
+        alt: "GoTechCom — Giải pháp công nghệ toàn diện cho doanh nghiệp",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "GoTechCom — Giải pháp công nghệ toàn diện cho doanh nghiệp",
     description:
       "Chuyên cung cấp phần mềm quản lý bán hàng, trợ lý AI, dịch vụ tư vấn AI và phát triển phần mềm cho doanh nghiệp vừa và nhỏ.",
+    images: ["/api/og"],
   },
   alternates: {
     canonical: siteUrl,
@@ -84,6 +93,9 @@ export default function RootLayout({
   return (
     <html lang="vi">
       <head>
+        <link rel="preconnect" href="https://cloud.umami.is" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         {/* Umami Analytics - self-hosted free analytics */}
         <Script
           defer

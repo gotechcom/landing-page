@@ -23,7 +23,7 @@ export default function Products() {
             <div className="relative">
               <div className="flex items-center gap-4">
                 <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-primary-dark text-white">
-                  <svg className="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg className="h-7 w-7" fill="none" aria-hidden="true" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 100 4 2 2 0 000-4z" />
                   </svg>
                 </div>
@@ -60,6 +60,7 @@ export default function Products() {
                     <svg
                       className="h-4 w-4 shrink-0 text-primary"
                       fill="none"
+                      aria-hidden="true"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
                     >
@@ -87,7 +88,7 @@ export default function Products() {
                 className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary transition-colors hover:text-primary-dark"
               >
                 Tìm hiểu thêm
-                <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="h-4 w-4" fill="none" aria-hidden="true" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                 </svg>
               </a>
@@ -100,7 +101,7 @@ export default function Products() {
             <div className="relative">
               <div className="flex items-center gap-4">
                 <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-accent to-cyan-600 text-white">
-                  <svg className="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg className="h-7 w-7" fill="none" aria-hidden="true" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                   </svg>
                 </div>
@@ -137,6 +138,7 @@ export default function Products() {
                     <svg
                       className="h-4 w-4 shrink-0 text-accent"
                       fill="none"
+                      aria-hidden="true"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
                     >
@@ -164,7 +166,7 @@ export default function Products() {
                 className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-accent transition-colors hover:text-cyan-700"
               >
                 Tìm hiểu thêm
-                <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="h-4 w-4" fill="none" aria-hidden="true" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                 </svg>
               </a>
