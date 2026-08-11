@@ -18,7 +18,7 @@ export default function About() {
               từ ngày <strong>18/11/2015</strong>, chuyên cung cấp các giải pháp
               phần mềm, nền tảng công nghệ và dịch vụ tư vấn AI cho doanh
               nghiệp vừa và nhỏ tại Việt Nam. Sứ mệnh của chúng tôi là mang đến
-              những dịch vụ công nghệ tại Việt Nam có chất lượng quốc tế nhưng
+              những dịch vụ công nghệ tại Việt Nam có chất lượng cao,
               được tối ưu cho thị trường nội địa, giúp doanh nghiệp tiết kiệm
               chi phí và tăng trưởng bền vững trong kỷ nguyên số.
             </p>

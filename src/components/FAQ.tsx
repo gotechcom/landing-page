@@ -22,7 +22,7 @@ const faqs = [
   {
     question: "GoTechCom hỗ trợ khách hàng ở những khu vực nào?",
     answer:
-      "GoTechCom có trụ sở chính tại Hà Nội và cung cấp các dịch vụ công nghệ tại Việt Nam trên toàn quốc. Đội ngũ hỗ trợ kỹ thuật hoạt động 24/7, sẵn sàng giải đáp thắc mắc và xử lý sự cố cho khách hàng sử dụng phần mềm quản lý bán hàng GoStore.vn cũng như các dịch vụ khác. Chúng tôi cũng hỗ trợ triển khai trực tiếp tại các tỉnh thành lớn như TP.HCM, Đà Nẵng, Hải Phòng và Cần Thơ.",
+      "GoTechCom có trụ sở chính tại Hà Nội và hỗ trợ khách hàng trên cả nước từ xa qua các kênh trực tuyến. Đội ngũ hỗ trợ kỹ thuật hoạt động 24/7, sẵn sàng giải đáp thắc mắc và xử lý sự cố cho khách hàng sử dụng phần mềm quản lý bán hàng GoStore.vn cũng như các dịch vụ khác.",
   },
   {
     question: "BetinyAI có an toàn cho trẻ em không?",
