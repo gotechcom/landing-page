@@ -15,17 +15,27 @@ export default function Hero() {
           </div>
 
           <h1 className="animate-fade-in-up animation-delay-200 text-4xl font-bold leading-tight tracking-tight text-foreground md:text-5xl lg:text-6xl">
-            Giải pháp công nghệ
+            Phần mềm quản lý bán hàng
             <br />
             <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-              toàn diện cho doanh nghiệp
+              &amp; giải pháp AI doanh nghiệp toàn diện
             </span>
           </h1>
 
           <p className="animate-fade-in-up animation-delay-400 mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
             Từ năm 2015, GoTechCom đồng hành cùng hàng nghìn doanh nghiệp Việt
             Nam trong hành trình chuyển đổi số, ứng dụng AI và phát triển phần
-            mềm.
+            mềm. Chúng tôi cung cấp hệ sinh thái các dịch vụ công nghệ tại Việt Nam
+            bao gồm phần mềm quản lý bán hàng đa kênh GoStore.vn, trợ lý AI giáo
+            dục BetinyAI, cùng đội ngũ chuyên gia giàu kinh nghiệm trong lĩnh vực
+            tư vấn giải pháp AI doanh nghiệp và phát triển phần mềm theo yêu cầu.
+            Dù bạn đang tìm kiếm một nền tảng quản lý kinh doanh hiệu quả, một
+            giải pháp trí tuệ nhân tạo để tối ưu vận hành, hay một đối tác để xây
+            dựng hệ thống phần mềm riêng biệt — GoTechCom đều có câu trả lời phù
+            hợp. Với hơn 1.000 khách hàng từ chuỗi bán lẻ, nhà hàng, thời trang,
+            đến doanh nghiệp giáo dục, chúng tôi hiểu rõ những thách thức mà doanh
+            nghiệp Việt phải đối mặt và mang đến giải pháp thực tế, đo lường được
+            hiệu quả. Hãy khám phá <a href="#products" className="text-primary font-semibold underline underline-offset-2 hover:text-primary-dark">các sản phẩm công nghệ</a> hoặc tìm hiểu thêm về <a href="#services" className="text-primary font-semibold underline underline-offset-2 hover:text-primary-dark">dịch vụ phát triển phần mềm</a> của chúng tôi.
           </p>
 
           <div className="animate-fade-in-up animation-delay-600 mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">

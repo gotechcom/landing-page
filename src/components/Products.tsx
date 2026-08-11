@@ -7,12 +7,25 @@ export default function Products() {
             Sản phẩm
           </span>
           <h2 className="mt-4 text-3xl font-bold text-foreground md:text-4xl">
-            Sản phẩm công nghệ{" "}
-            <span className="text-primary">nổi bật</span>
+            Sản phẩm phần mềm quản lý bán hàng
+            <br />
+            <span className="text-primary">&amp; giải pháp AI doanh nghiệp</span>
           </h2>
           <p className="mt-4 text-lg text-muted">
             Các nền tảng và sản phẩm được thiết kế để giải quyết bài toán thực
-            tế của doanh nghiệp và người dùng Việt Nam.
+            tế của doanh nghiệp và người dùng Việt Nam. GoTechCom tự hào mang
+            đến hệ sinh thái sản phẩm công nghệ đa dạng, từ phần mềm quản lý
+            bán hàng đa kênh cho đến trợ lý AI giáo dục đột phá. Mỗi sản phẩm
+            đều được phát triển dựa trên nghiên cứu kỹ lưỡng về nhu cầu thị
+            trường Việt Nam, kết hợp các dịch vụ công nghệ tại Việt Nam tốt
+            nhất để tạo nên giá trị thực cho người dùng.
+          </p>
+          <p className="mt-4 text-lg text-muted">
+            Bên cạnh hai sản phẩm chủ lực dưới đây, chúng tôi còn cung cấp
+            dịch vụ <a href="#services" className="text-primary font-semibold underline underline-offset-2 hover:text-primary-dark">phát triển phần mềm theo yêu cầu</a>,
+            giúp doanh nghiệp xây dựng hệ thống công nghệ riêng biệt. Nếu bạn
+            đang tìm kiếm giải pháp AI doanh nghiệp hoặc nền tảng quản lý kinh
+            doanh toàn diện, hãy <a href="#contact" className="text-primary font-semibold underline underline-offset-2 hover:text-primary-dark">liên hệ với chúng tôi</a> để được tư vấn chi tiết.
           </p>
         </div>
 
@@ -41,7 +54,17 @@ export default function Products() {
                 Không chỉ là phần mềm quản lý bán hàng — GoStore cung cấp một
                 giải pháp kinh doanh toàn diện kết hợp POS, website thương mại
                 điện tử và công cụ hỗ trợ khách hàng trên nền tảng điện toán
-                đám mây.
+                đám mây. Được ra mắt từ năm 2017, GoStore.vn đã trở thành nền
+                tảng được hàng nghìn chủ shop, chuỗi cửa hàng và doanh nghiệp
+                bán lẻ tại Việt Nam tin dùng. Hệ thống POS thông minh giúp
+                nhân viên thao tác nhanh chóng, quản lý tồn kho chính xác theo
+                thời gian thực, và tự động đồng bộ dữ liệu giữa các chi nhánh.
+                Website thương mại điện tử tích hợp sẵn giúp doanh nghiệp mở
+                rộng kênh bán hàng online mà không cần đầu tư hạ tầng riêng.
+                GoStore cũng tích hợp các công cụ chatbot AI, email marketing
+                và báo cáo phân tích doanh thu — tất cả trong một nền tảng
+                duy nhất. Đây chính là giải pháp AI doanh nghiệp được thiết
+                kế đặc biệt cho ngành bán lẻ Việt Nam. Xem thêm <a href="#services" className="text-primary font-semibold underline underline-offset-2 hover:text-primary-dark">dịch vụ tư vấn giải pháp AI</a> để tối ưu hiệu quả kinh doanh.
               </p>
 
               <div className="mt-6 grid grid-cols-2 gap-3">
@@ -118,7 +141,18 @@ export default function Products() {
                 BetinyAI — &quot;Look Up, Child&quot; — trợ lý AI không màn hình
                 dành cho trẻ em, kết hợp tương tác giọng nói tự nhiên, giáo dục
                 cá nhân hóa và bảo mật tuyệt đối trong hình dáng đồ chơi nhồi
-                bông dễ thương.
+                bông dễ thương. Sản phẩm đại diện cho cam kết của GoTechCom
+                trong việc ứng dụng giải pháp AI doanh nghiệp vào lĩnh vực giáo
+                dục — một trong những dịch vụ công nghệ tại Việt Nam đang phát
+                triển mạnh mẽ. BetinyAI sử dụng mô hình ngôn ngữ lớn được tinh
+                chỉnh riêng cho trẻ em, đảm bảo nội dung an toàn, phù hợp lứa
+                tuổi và kích thích sự tò mò, sáng tạo. Với lõi AI 4G tích hợp
+                GPS, phụ huynh có thể yên tâm theo dõi vị trí con em mà không
+                lo con tiếp xúc với màn hình độc hại. Sản phẩm tuân thủ nghiêm
+                ngặt các tiêu chuẩn COPPA và GDPR về bảo vệ dữ liệu trẻ em.
+                BetinyAI cũng là minh chứng cho năng lực phát triển phần mềm
+                theo yêu cầu của đội ngũ GoTechCom — kết hợp phần cứng, AI và
+                giáo dục trong một sản phẩm duy nhất. Khám phá thêm <a href="#about" className="text-primary font-semibold underline underline-offset-2 hover:text-primary-dark">về GoTechCom</a> và hành trình đổi mới sáng tạo.
               </p>
 
               <div className="mt-6 grid grid-cols-2 gap-3">

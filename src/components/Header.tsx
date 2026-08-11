@@ -7,6 +7,8 @@ const navLinks = [
   { href: "#about", label: "Về chúng tôi" },
   { href: "#products", label: "Sản phẩm" },
   { href: "#services", label: "Dịch vụ" },
+  { href: "#testimonials", label: "Đánh giá" },
+  { href: "#faq", label: "FAQ" },
   { href: "#contact", label: "Liên hệ" },
 ];
 
