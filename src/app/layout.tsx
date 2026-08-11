@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s | GoTechCom",
   },
   description:
-    "Công ty Cổ phần Công nghệ GoTechCom (GOTC) — chuyên cung cấp phần mềm quản lý bán hàng GoStore.vn, trợ lý AI BetinyAI, dịch vụ tư vấn AI, phát triển hạ tầng công nghệ và phần mềm theo yêu cầu cho doanh nghiệp vừa và nhỏ tại Việt Nam từ năm 2015.",
+    "GoTechCom (GOTC) — Giải pháp công nghệ: phần mềm GoStore.vn, trợ lý AI BetinyAI, tư vấn AI và phát triển phần mềm cho doanh nghiệp Việt Nam.",
   keywords: [
     "GoTechCom",
     "GOTC",
@@ -84,7 +84,7 @@ export default function RootLayout({
   return (
     <html lang="vi">
       <head>
-        {/* Umami Analytics - self-hosted free analytics */}
+        <meta name="theme-color" content="#2563eb" />
         <Script
           defer
           src="https://cloud.umami.is/script.js"
