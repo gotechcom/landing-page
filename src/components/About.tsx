@@ -9,20 +9,29 @@ export default function About() {
               Về GoTechCom
             </span>
             <h2 className="mt-4 text-3xl font-bold leading-tight text-foreground md:text-4xl">
-              Đối tác công nghệ
+              Đối tác cung cấp giải pháp AI doanh nghiệp
               <br />
-              <span className="text-primary">đáng tin cậy</span> của bạn
+              <span className="text-primary">&amp; phần mềm quản lý bán hàng</span> hàng đầu
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-muted">
               Công ty Cổ phần Công nghệ GoTechCom (GOTC CO.,LTD) được thành lập
               từ ngày <strong>18/11/2015</strong>, chuyên cung cấp các giải pháp
               phần mềm, nền tảng công nghệ và dịch vụ tư vấn AI cho doanh
-              nghiệp vừa và nhỏ tại Việt Nam.
+              nghiệp vừa và nhỏ tại Việt Nam. Sứ mệnh của chúng tôi là mang đến
+              những dịch vụ công nghệ tại Việt Nam có chất lượng quốc tế nhưng
+              được tối ưu cho thị trường nội địa, giúp doanh nghiệp tiết kiệm
+              chi phí và tăng trưởng bền vững trong kỷ nguyên số.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-muted">
               Với hơn 10 năm kinh nghiệm, chúng tôi tự hào đã đồng hành cùng
               hàng nghìn doanh nghiệp trong hành trình chuyển đổi số, từ quản
               lý bán hàng, thương mại điện tử đến ứng dụng trí tuệ nhân tạo.
+              Đội ngũ kỹ sư của GoTechCom không ngừng nghiên cứu và phát triển
+              các sản phẩm phần mềm quản lý bán hàng thế hệ mới, tích hợp công
+              nghệ AI tiên tiến nhất. Chúng tôi cũng cung cấp dịch vụ phát triển
+              phần mềm theo yêu cầu, giúp mỗi doanh nghiệp sở hữu hệ thống công
+              nghệ mang dấu ấn riêng, phù hợp với quy trình vận hành đặc thù.
+              Tìm hiểu thêm về <a href="#products" className="text-primary font-semibold underline underline-offset-2 hover:text-primary-dark">sản phẩm GoStore.vn</a> và <a href="#services" className="text-primary font-semibold underline underline-offset-2 hover:text-primary-dark">các dịch vụ công nghệ</a> mà chúng tôi cung cấp.
             </p>
 
             <div className="mt-8 grid grid-cols-2 gap-6">
