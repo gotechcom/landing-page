@@ -1,6 +1,6 @@
 export default function About() {
   return (
-    <section id="about" className="py-20 md:py-28">
+    <section id="about" aria-label="Về chúng tôi" className="py-20 md:py-28">
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid items-center gap-12 md:grid-cols-2 md:gap-16">
           {/* Left content */}

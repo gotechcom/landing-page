@@ -1,6 +1,6 @@
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-white via-blue-50/50 to-cyan-50/30 pt-32 pb-20 md:pt-40 md:pb-28">
+    <section id="main-content" aria-label="Giới thiệu" className="relative overflow-hidden bg-gradient-to-br from-white via-blue-50/50 to-cyan-50/30 pt-32 pb-20 md:pt-40 md:pb-28">
       {/* Background decoration */}
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute -top-40 -right-40 h-[500px] w-[500px] rounded-full bg-primary/5 blur-3xl" />

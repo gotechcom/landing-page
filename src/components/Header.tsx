@@ -28,6 +28,12 @@ export default function Header() {
           : "bg-transparent"
       }`}
     >
+      <a
+        href="#main-content"
+        className="skip-nav sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[100] focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white focus:outline-none"
+      >
+        Bỏ qua điều hướng
+      </a>
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         <Link href="/" className="flex items-center gap-2">
           <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-white font-bold text-lg">
@@ -38,7 +44,7 @@ export default function Header() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav aria-label="Main navigation" className="hidden items-center gap-8 md:flex">
           {navLinks.map((link) => (
             <a
               key={link.href}
@@ -87,7 +93,7 @@ export default function Header() {
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-border bg-white px-6 py-4 md:hidden">
+        <nav aria-label="Mobile navigation" className="border-t border-border bg-white px-6 py-4 md:hidden">
           {navLinks.map((link) => (
             <a
               key={link.href}
@@ -105,7 +111,7 @@ export default function Header() {
           >
             Liên hệ ngay
           </a>
-        </div>
+        </nav>
       )}
     </header>
   );

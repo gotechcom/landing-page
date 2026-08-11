@@ -84,7 +84,8 @@ export default function RootLayout({
   return (
     <html lang="vi">
       <head>
-        {/* Umami Analytics - self-hosted free analytics */}
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://cloud.umami.is" />
         <Script
           defer
           src="https://cloud.umami.is/script.js"
