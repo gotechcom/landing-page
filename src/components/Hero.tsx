@@ -14,7 +14,7 @@ export default function Hero() {
             Công nghệ tạo nên giá trị
           </div>
 
-          <h1 className="animate-fade-in-up animation-delay-200 text-4xl font-bold leading-tight tracking-tight text-foreground md:text-5xl lg:text-6xl">
+          <h1 data-testid="hero-heading" className="animate-fade-in-up animation-delay-200 text-4xl font-bold leading-tight tracking-tight text-foreground md:text-5xl lg:text-6xl">
             Giải pháp công nghệ
             <br />
             <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
