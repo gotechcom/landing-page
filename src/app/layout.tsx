@@ -107,10 +107,9 @@ export default function RootLayout({
               taxID: "0107123893",
               address: {
                 "@type": "PostalAddress",
-                streetAddress:
-                  "Tầng 5, số 1/120 đường Trường Chinh, Phường Phương Mai",
-                addressLocality: "Quận Đống Đa",
-                addressRegion: "Hà Nội",
+                streetAddress: "Tầng 4, Số 185 Chùa Láng",
+                addressLocality: "Phường Láng",
+                addressRegion: "Thành phố Hà Nội",
                 addressCountry: "VN",
               },
               contactPoint: {

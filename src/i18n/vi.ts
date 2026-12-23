@@ -149,7 +149,7 @@ const vi = {
       tax_id: "0107123893",
       representative: "Lê Cao Minh Thành",
       address:
-        "Tầng 5, số 1/120 đường Trường Chinh, Phường Phương Mai, Quận Đống Đa, Hà Nội",
+        "Tầng 4, Số 185 Chùa Láng, Phường Láng, Thành phố Hà Nội, Việt Nam",
       email: "thanhle@gotechcom.com",
       phone: "+84936900898",
     },
@@ -158,7 +158,7 @@ const vi = {
   footer: {
     copyright: "© {year} CÔNG TY CỔ PHẦN CÔNG NGHỆ GOTECHCOM. Tất cả quyền được bảo lưu.",
     address:
-      "Tầng 5, số 1/120 đường Trường Chinh, Phường Phương Mai, Quận Đống Đa, Hà Nội",
+      "Tầng 4, Số 185 Chùa Láng, Phường Láng, Thành phố Hà Nội, Việt Nam",
     links: {
       privacy: "Chính sách bảo mật",
       terms: "Điều khoản sử dụng",

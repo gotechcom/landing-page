@@ -259,7 +259,7 @@ const en = {
       tax_id: "0107123893",
       representative: "Le Cao Minh Thanh",
       address:
-        "5th Floor, 1/120 Truong Chinh Street, Phuong Mai Ward, Dong Da District, Hanoi",
+        "4th Floor, 185 Chua Lang, Lang Ward, Hanoi, Vietnam",
       email: "thanhle@gotechcom.com",
       phone: "+84936900898",
     },
@@ -268,7 +268,7 @@ const en = {
   footer: {
     copyright: "© {year} GOTECHCOM TECHNOLOGY JSC. All rights reserved.",
     address:
-      "5th Floor, 1/120 Truong Chinh Street, Phuong Mai Ward, Dong Da District, Hanoi",
+      "4th Floor, 185 Chua Lang, Lang Ward, Hanoi, Vietnam",
     links: {
       privacy: "Privacy Policy",
       terms: "Terms of Service",
