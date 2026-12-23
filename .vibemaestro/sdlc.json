@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "language": "vi",
+  "merge": {
+    "deny_globs": [
+      ".github/**",
+      ".vibemaestro/**",
+      "wrangler.*",
+      "open-next.config.*",
+      "package.json",
+      "pnpm-lock.yaml",
+      "pnpm-workspace.yaml",
+      "next.config.*",
+      "postcss.config.*",
+      ".npmrc",
+      ".pnpmfile.cjs",
+      ".env*",
+      "public/_*",
+      "eslint.config.*",
+      ".claude/**",
+      ".mcp.json",
+      "**/*secret*",
+      ".*",
+      ".*/**",
+      "babel.config.*",
+      "tsconfig.json",
+      "jsconfig.json",
+      "app/**",
+      "pages/**",
+      "**/node_modules/**"
+    ]
+  }
+}
