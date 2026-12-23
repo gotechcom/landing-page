@@ -28,4 +28,4 @@ mục "Thêm một dòng vào sổ hiện trạng" ở repo hub.
   Check này không bắt buộc trong ruleset.
 - Điều phối viên merge thay đổi nội dung qua merge guard của bộ kit, bằng squash.
   Đường dẫn trong `merge.deny_globs` của `.vibemaestro/sdlc.json` chỉ owner merge.
-- Mã trong `src/` chạy ở bước build của `deploy.yml`, nơi đọc được token Cloudflare: đọc diff của `src/` trước khi merge.
+- Mã trong `src/` chạy ở bước build của `deploy.yml`, nơi đọc được token Cloudflare: đọc diff của mọi file ngoài `kb/` trước khi merge.
