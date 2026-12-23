@@ -3,6 +3,7 @@ issue: 16
 description: "Đổi địa chỉ công ty trên gotechcom.com sang địa chỉ mới ở Phường Láng"
 type: task
 focus: P1
+spec: kb/specs/2026-12-23-gtl-address.md
 ---
 
 # Cập nhật địa chỉ công ty trên landing page
