@@ -1,5 +1,5 @@
 ---
-description: "Chữ về BetinyAI (vi, en, metadata) đổi từ thiết bị trẻ em sang thiết bị AI ghi âm và viết ghi chú"
+description: "Chữ về BetinyAI (vi, en, metadata) thay mô tả sản phẩm cũ bằng thiết bị AI ghi âm và viết ghi chú"
 ---
 
 # Chữ về BetinyAI nói đúng sản phẩm hiện nay
@@ -21,7 +21,7 @@ Người xem gotechcom.com, bằng tiếng Việt hay tiếng Anh, đọc thấy
 - Khi mở trang bằng tiếng Việt hoặc tiếng Anh thì khối sản phẩm có cùng nội dung, đủ mô tả và năm tính năng.
 - Khi đọc hero, giới thiệu, FAQ và metadata thì tên sản phẩm là "BetinyAI", không phải "Betinyai.com" hay "Betinyai".
 - Khi đọc giới thiệu và FAQ thì BetinyAI là "thiết bị AI ghi âm và viết ghi chú" / "an AI device that records and writes notes".
-- Khi tìm trong `src` và `public` thì không còn chữ về trẻ em, không màn hình, GPS, phụ huynh hay ra mắt năm 2025.
+- Khi đọc trang ở cả hai ngôn ngữ, metadata, JSON-LD, chữ thay ảnh và tên file ảnh thì không có gì nối BetinyAI với mô tả sản phẩm cũ hay năm ra mắt 2025.
 - Khi đổi ngôn ngữ ở khổ 390 và 1280 px thì mọi chữ về BetinyAI đổi theo và bố cục không vỡ.
 
 ## Rủi ro cần test phủ
@@ -34,5 +34,5 @@ Tác nhân: chỉ người sửa repo ghi được các chữ này; trang không
 
 ## Cần làm rõ
 
-- JSON-LD `Product` của BetinyAI đang ghi "Giải pháp AI thông minh cho doanh nghiệp". Câu này không gọi là thiết bị trẻ em nên intent
-  không nêu, nhưng cũng sai về sản phẩm. Đề xuất: đổi thành "Thiết bị AI ghi âm và viết ghi chú", vì đó là chữ về BetinyAI mà máy tìm kiếm đọc.
+Không còn. Điều phối viên đã duyệt: mô tả JSON-LD `Product` của BetinyAI là "Thiết bị AI ghi âm và viết ghi chú"; bản tiếng Anh, nếu có,
+là "An AI device that records and writes notes". Trang hiện chỉ có một bản JSON-LD và metadata, bằng tiếng Việt.

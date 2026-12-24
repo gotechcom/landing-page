@@ -123,7 +123,7 @@ const en = {
   hero: {
     headline: "Trusted Digital Transformation Solutions for Vietnamese Small and Medium Businesses",
     subheadline:
-      "Since 2015, GoTechCom has delivered 200+ projects for 500+ Vietnamese businesses. We provide custom software, cloud infrastructure, and AI consulting through proven expertise and flagship products like GoStore.vn and Betinyai.com. Partner with us to drive sustainable growth in the digital economy.",
+      "Since 2015, GoTechCom has delivered 200+ projects for 500+ Vietnamese businesses. We provide custom software, cloud infrastructure, and AI consulting through proven expertise and flagship products like GoStore.vn and BetinyAI. Partner with us to drive sustainable growth in the digital economy.",
     cta_contact: "Get in Touch",
     cta_learn_more: "Learn More",
   },
@@ -131,7 +131,7 @@ const en = {
   about: {
     title: "About GoTechCom",
     description:
-      "GoTechCom Technology JSC was founded in 2015 with a clear vision: to become the trusted technology partner for Vietnamese enterprises on their digital transformation journey. Over the past decade, we have grown from a small software development team into a comprehensive technology solutions provider, serving more than 500 clients across retail, education, manufacturing, and services. Our flagship products — GoStore.vn for retail management and Betinyai.com for AI-powered children's education — demonstrate our commitment to creating practical, scalable solutions. Our team of experienced engineers and consultants follows international standards while maintaining deep understanding of the local market. From infrastructure development to custom software and AI consulting, we provide end-to-end services covering the entire technology stack. We build long-term partnerships with our clients, providing ongoing support and continuous improvement to ensure their sustained success.",
+      "GoTechCom Technology JSC was founded in 2015 with a clear vision: to become the trusted technology partner for Vietnamese enterprises on their digital transformation journey. Over the past decade, we have grown from a small software development team into a comprehensive technology solutions provider, serving more than 500 clients across retail, education, manufacturing, and services. Our flagship products — GoStore.vn for retail management and BetinyAI, an AI device that records and writes notes — demonstrate our commitment to creating practical, scalable solutions. Our team of experienced engineers and consultants follows international standards while maintaining deep understanding of the local market. From infrastructure development to custom software and AI consulting, we provide end-to-end services covering the entire technology stack. We build long-term partnerships with our clients, providing ongoing support and continuous improvement to ensure their sustained success.",
     stats: {
       years: "Years of Experience",
       projects: "Projects Delivered",
@@ -159,17 +159,16 @@ const en = {
       ],
     },
     betinyai: {
-      name: "Betinyai.com",
-      year: "2025",
+      name: "BetinyAI",
+      year: "2026",
       description:
-        "Betinyai.com is a screen-free AI companion device designed to nurture creativity and learning in children. Launched in 2025, it uses voice interaction and age-appropriate educational content, with parental controls and GPS tracking for safety.",
+        "BetinyAI records your lectures and meetings and turns them into notes. Put Betiny on the table and press twice to record. When you finish, BetinyAI transcribes the recording, gives it a title and writes a short summary.",
       features: [
-        "Smart AI voice interaction",
-        "Age-appropriate educational content",
-        "GPS location tracking for safety",
-        "Parental controls via mobile app",
-        "NFC-enabled plush toy shells",
-        "Screen-free — protecting children's eyes",
+        "Press twice to start recording",
+        "Automatic transcript, title and summary",
+        "Read your notes on your phone or computer",
+        "Find an old session with one keyword",
+        "Share a note with a link",
       ],
     },
   },
@@ -205,12 +204,12 @@ const en = {
       {
         question: "What is GoTechCom and what do you do?",
         answer:
-          "GoTechCom Technology JSC is a Vietnamese technology company founded in 2015, specializing in digital transformation solutions for small and medium businesses. We provide custom software development, technology infrastructure services, and AI consulting. We also develop our own products including GoStore.vn (POS management platform) and Betinyai.com (AI children's education device).",
+          "GoTechCom Technology JSC is a Vietnamese technology company founded in 2015, specializing in digital transformation solutions for small and medium businesses. We provide custom software development, technology infrastructure services, and AI consulting. We also develop our own products including GoStore.vn (POS management platform) and BetinyAI (an AI device that records and writes notes).",
       },
       {
         question: "What are your main products and services?",
         answer:
-          "Our flagship products are GoStore.vn, a cloud-based POS retail management system for businesses, and Betinyai.com, a screen-free AI companion device for children's education. Our services include technology infrastructure development, custom software development tailored to your business needs, and AI consulting to help you leverage artificial intelligence for business growth.",
+          "Our flagship products are GoStore.vn, a cloud-based POS retail management system for businesses, and BetinyAI, an AI device that records and writes notes. Our services include technology infrastructure development, custom software development tailored to your business needs, and AI consulting to help you leverage artificial intelligence for business growth.",
       },
       {
         question: "How does your development process work?",

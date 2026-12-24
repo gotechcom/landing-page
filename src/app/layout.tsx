@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "giải pháp công nghệ",
     "phần mềm doanh nghiệp",
     "GoStore",
-    "Betinyai",
+    "BetinyAI",
     "AI consulting",
     "custom software Vietnam",
     "phát triển phần mềm",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "GoTechCom - Kiến tạo giải pháp công nghệ cho doanh nghiệp Việt",
     description:
-      "Giải pháp phần mềm, hạ tầng công nghệ và tư vấn AI cho doanh nghiệp vừa và nhỏ. Sản phẩm: GoStore.vn, Betinyai.com",
+      "Giải pháp phần mềm, hạ tầng công nghệ và tư vấn AI cho doanh nghiệp vừa và nhỏ. Sản phẩm: GoStore.vn, BetinyAI",
     url: "https://gotechcom.com",
     siteName: "GoTechCom",
     locale: "vi_VN",
@@ -153,7 +153,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Product",
               name: "BetinyAI",
-              description: "Giải pháp AI thông minh cho doanh nghiệp",
+              description: "Thiết bị AI ghi âm và viết ghi chú",
               brand: {
                 "@type": "Brand",
                 name: "GoTechCom",
