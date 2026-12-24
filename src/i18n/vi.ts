@@ -13,7 +13,7 @@ const vi = {
   hero: {
     headline: "Giải pháp Chuyển đổi số tin cậy cho doanh nghiệp vừa và nhỏ Việt Nam",
     subheadline:
-      "Từ năm 2015, GoTechCom đã thực hiện hơn 200 dự án cho 500+ doanh nghiệp Việt. Chúng tôi cung cấp phần mềm theo yêu cầu, hạ tầng công nghệ và tư vấn AI qua các sản phẩm GoStore.vn và Betinyai.com. Hãy đồng hành cùng chúng tôi để phát triển bền vững trong kỷ nguyên số.",
+      "Từ năm 2015, GoTechCom đã thực hiện hơn 200 dự án cho 500+ doanh nghiệp Việt. Chúng tôi cung cấp phần mềm theo yêu cầu, hạ tầng công nghệ và tư vấn AI qua các sản phẩm GoStore.vn và BetinyAI. Hãy đồng hành cùng chúng tôi để phát triển bền vững trong kỷ nguyên số.",
     cta_contact: "Liên hệ tư vấn",
     cta_learn_more: "Tìm hiểu thêm",
   },
@@ -21,7 +21,7 @@ const vi = {
   about: {
     title: "Về GoTechCom",
     description:
-      "CÔNG TY CỔ PHẦN CÔNG NGHỆ GOTECHCOM được thành lập năm 2015 với tầm nhìn trở thành đối tác công nghệ đáng tin cậy cho doanh nghiệp Việt trên hành trình chuyển đổi số. Trong hơn một thập kỷ qua, chúng tôi đã phát triển từ một đội ngũ nhỏ thành nhà cung cấp giải pháp công nghệ toàn diện, phục vụ hơn 500 khách hàng trên nhiều lĩnh vực bao gồm bán lẻ, giáo dục, sản xuất và dịch vụ. Các sản phẩm chủ lực — GoStore.vn cho quản lý bán hàng và Betinyai.com cho giáo dục trẻ em bằng AI — minh chứng cho cam kết tạo ra giải pháp thực tiễn, có khả năng mở rộng. Đội ngũ kỹ sư và tư vấn viên giàu kinh nghiệm tuân thủ tiêu chuẩn quốc tế đồng thời am hiểu sâu sắc thị trường địa phương. Từ phát triển hạ tầng, phần mềm theo yêu cầu đến tư vấn AI, chúng tôi cung cấp dịch vụ toàn diện bao phủ toàn bộ ngăn xếp công nghệ. Chúng tôi xây dựng quan hệ đối tác dài hạn, hỗ trợ liên tục để đảm bảo thành công bền vững của khách hàng.",
+      "CÔNG TY CỔ PHẦN CÔNG NGHỆ GOTECHCOM được thành lập năm 2015 với tầm nhìn trở thành đối tác công nghệ đáng tin cậy cho doanh nghiệp Việt trên hành trình chuyển đổi số. Trong hơn một thập kỷ qua, chúng tôi đã phát triển từ một đội ngũ nhỏ thành nhà cung cấp giải pháp công nghệ toàn diện, phục vụ hơn 500 khách hàng trên nhiều lĩnh vực bao gồm bán lẻ, giáo dục, sản xuất và dịch vụ. Các sản phẩm chủ lực — GoStore.vn cho quản lý bán hàng và BetinyAI, thiết bị AI ghi âm và viết ghi chú — minh chứng cho cam kết tạo ra giải pháp thực tiễn, có khả năng mở rộng. Đội ngũ kỹ sư và tư vấn viên giàu kinh nghiệm tuân thủ tiêu chuẩn quốc tế đồng thời am hiểu sâu sắc thị trường địa phương. Từ phát triển hạ tầng, phần mềm theo yêu cầu đến tư vấn AI, chúng tôi cung cấp dịch vụ toàn diện bao phủ toàn bộ ngăn xếp công nghệ. Chúng tôi xây dựng quan hệ đối tác dài hạn, hỗ trợ liên tục để đảm bảo thành công bền vững của khách hàng.",
     stats: {
       years: "Năm kinh nghiệm",
       projects: "Dự án hoàn thành",
@@ -49,17 +49,16 @@ const vi = {
       ],
     },
     betinyai: {
-      name: "Betinyai.com",
-      year: "2025",
+      name: "BetinyAI",
+      year: "2026",
       description:
-        "Betinyai.com là thiết bị đồng hành AI không màn hình, nuôi dưỡng sự sáng tạo và học hỏi ở trẻ nhỏ. Ra mắt năm 2025, thiết bị sử dụng tương tác giọng nói và nội dung giáo dục theo độ tuổi, với kiểm soát phụ huynh và định vị GPS an toàn.",
+        "BetinyAI ghi lại buổi học, buổi họp và viết thành ghi chú cho bạn. Bạn đặt Betiny lên bàn và bấm hai lần để ghi âm. Khi bạn ghi xong, BetinyAI tự chép lời, đặt tiêu đề và viết vài dòng tóm tắt.",
       features: [
-        "Tương tác bằng giọng nói với AI thông minh",
-        "Nội dung giáo dục phong phú theo độ tuổi",
-        "Định vị GPS theo dõi vị trí an toàn",
-        "Kiểm soát của phụ huynh qua ứng dụng",
-        "Vỏ thú nhồi bông tích hợp NFC",
-        "Không màn hình — bảo vệ mắt trẻ em",
+        "Bấm hai lần để bắt đầu ghi âm",
+        "Tự chép lời, đặt tiêu đề và tóm tắt",
+        "Xem ghi chú trên điện thoại hoặc máy tính",
+        "Tìm lại buổi cũ bằng một từ khoá",
+        "Chia sẻ ghi chú bằng một đường dẫn",
       ],
     },
   },
@@ -95,12 +94,12 @@ const vi = {
       {
         question: "GoTechCom là gì và chúng tôi làm gì?",
         answer:
-          "Công ty Cổ phần Công nghệ GoTechCom là công ty công nghệ Việt Nam được thành lập năm 2015, chuyên cung cấp giải pháp chuyển đổi số cho doanh nghiệp vừa và nhỏ. Chúng tôi cung cấp dịch vụ phát triển phần mềm tùy chỉnh, dịch vụ hạ tầng công nghệ và tư vấn AI. Chúng tôi cũng phát triển các sản phẩm riêng bao gồm GoStore.vn (nền tảng quản lý bán hàng POS) và Betinyai.com (thiết bị giáo dục trẻ em bằng AI).",
+          "Công ty Cổ phần Công nghệ GoTechCom là công ty công nghệ Việt Nam được thành lập năm 2015, chuyên cung cấp giải pháp chuyển đổi số cho doanh nghiệp vừa và nhỏ. Chúng tôi cung cấp dịch vụ phát triển phần mềm tùy chỉnh, dịch vụ hạ tầng công nghệ và tư vấn AI. Chúng tôi cũng phát triển các sản phẩm riêng bao gồm GoStore.vn (nền tảng quản lý bán hàng POS) và BetinyAI (thiết bị AI ghi âm và viết ghi chú).",
       },
       {
         question: "Sản phẩm và dịch vụ chính của GoTechCom là gì?",
         answer:
-          "Sản phẩm chủ lực của chúng tôi là GoStore.vn, hệ thống quản lý bán hàng POS trên nền tảng đám mây cho doanh nghiệp, và Betinyai.com, thiết bị đồng hành AI không màn hình cho giáo dục trẻ em. Dịch vụ của chúng tôi bao gồm phát triển hạ tầng công nghệ, phát triển phần mềm theo yêu cầu phù hợp với nhu cầu kinh doanh của bạn, và tư vấn AI để giúp bạn tận dụng trí tuệ nhân tạo cho sự phát triển doanh nghiệp.",
+          "Sản phẩm chủ lực của chúng tôi là GoStore.vn, hệ thống quản lý bán hàng POS trên nền tảng đám mây cho doanh nghiệp, và BetinyAI, thiết bị AI ghi âm và viết ghi chú. Dịch vụ của chúng tôi bao gồm phát triển hạ tầng công nghệ, phát triển phần mềm theo yêu cầu phù hợp với nhu cầu kinh doanh của bạn, và tư vấn AI để giúp bạn tận dụng trí tuệ nhân tạo cho sự phát triển doanh nghiệp.",
       },
       {
         question: "Quy trình phát triển của GoTechCom như thế nào?",
